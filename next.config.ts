@@ -1,8 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  basePath: "/peptide-quiz",
-  assetPrefix: "/peptide-quiz",
+  assetPrefix: "https://quiz-peptides.vercel.app",
 };
 
 export default nextConfig;
