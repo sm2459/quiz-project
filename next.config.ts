@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  basePath: "/peptide-quiz",
+  assetPrefix: "/peptide-quiz",
 };
 
 export default nextConfig;
